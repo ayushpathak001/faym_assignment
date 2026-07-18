@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # User Payout Management System
 
 ## Overview
@@ -64,3 +65,6 @@ python -m pytest -q
 ```bash
 python seed_example.py
 ```
+=======
+# faym_assignment
+>>>>>>> 53bc5dd1194abb8e9a491a24c3854002c7a6c9b1
